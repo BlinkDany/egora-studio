@@ -12,6 +12,11 @@ import {
   brandFilm001Schema,
 } from "./compositions/BrandFilm001/schema";
 import { TOTAL_FRAMES } from "./compositions/BrandFilm001/timeline";
+import {
+  calculateEgoraPresentacionMetadata,
+  EgoraPresentacion,
+  egoraPresentacionSchema,
+} from "./compositions/EgoraPresentacion";
 import { ExplicadoFacil01Portada } from "./compositions/ExplicadoFacil01/Cover";
 import { BrandCheck, brandCheckSchema } from "./compositions/Lab/BrandCheck";
 import {
@@ -39,6 +44,22 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="Piezas">
+        <Composition
+          id="EgoraPresentacion"
+          component={EgoraPresentacion}
+          schema={egoraPresentacionSchema}
+          defaultProps={{
+            showSafeArea: false,
+            showCaptions: true,
+            voiceManifest: "narracion",
+            musicSrc: "audio/music/presentacion-v1.wav",
+            narration: null,
+          }}
+          calculateMetadata={calculateEgoraPresentacionMetadata}
+          durationInFrames={900}
+          fps={FPS}
+          {...formats.vertical}
+        />
         <Composition
           id="BrandFilm001"
           component={BrandFilm001}

@@ -60,6 +60,8 @@ Las composiciones aceptan audio por props (`soundtrack`) desde `studio/public/au
 | `studio/public/audio/sfx/*.wav` (14 efectos) | Biblioteca de SFX de EGORA Studio | `studio/scripts/make-sfx.mjs` (síntesis determinista en el repo, sin muestras de terceros) | **Propia** (EGORA Technologies), uso comercial | 2026-12-12 |
 | `studio/public/audio/music/curioso-ef01.wav` | «Curioso» — fondo electrónico ligero (Fa mayor) | `studio/scripts/make-music.mjs` (síntesis determinista en el repo, sin muestras ni loops de terceros) | **Propia** (EGORA Technologies), uso comercial | 2026-12-15 |
 | `studio/public/voice/ExplicadoFacil01/narracion.wav` | Narración de Explicado fácil 01, voz «Achird» | Gemini TTS `gemini-3.8-flash-tts` (API Interactions, nivel gratuito), generada con `npm run voice -- ExplicadoFacil01 --provider gemini --voice Achird` | Salida de IA: ver «Voces generadas con IA» | 2026-12-13/15 |
+| `studio/public/audio/music/presentacion-v1.wav` | Fondo para el reel de presentación (Fa mayor, 93 BPM, acorde final a 25,8 s) | `npm run music -- presentacion-v1 --seconds 31 --bpm 96 --end 25.8` (síntesis determinista, sin muestras de terceros) | **Propia** (EGORA Technologies), uso comercial | 2026-12-17 |
+| `studio/public/voice/EgoraPresentacion/narracion.wav` | Narración del reel «Tu próximo cliente ya te escribió», voz «Achird» | Gemini TTS `gemini-3.8-flash-tts` (nivel gratuito, 5 peticiones; se usa la toma original), `npm run voice -- EgoraPresentacion --provider gemini --voice Achird` | Salida de IA: ver «Voces generadas con IA» | 2026-12-17 |
 
 ### Voces generadas con IA (Gemini TTS)
 Verificado el 2026-12-15 en «Gemini API Additional Terms of Service», vigentes desde el 2026-03-23

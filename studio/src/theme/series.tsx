@@ -317,8 +317,42 @@ const motionExpresivo: SeriesPalette = {
   ...narrative.dark,
 };
 
+/**
+ * FC — Flow claro (PROPUESTA 2026-12-17, reel «Tu próximo cliente ya te escribió»): papel cálido, tinta carbón,
+ * lavanda profundizado (texto blanco ≥ 4,5:1) y verde narrativo para «enviar». Pensada para que las interfaces
+ * (celular, web, panel) se lean como producto real sobre fondo claro, sin el look oscuro de EF01.
+ */
+const flowClaro: SeriesPalette = {
+  name: "Flow claro",
+  bg: "#F6F3EC",
+  bgEnd: "#ECE9F7",
+  dots: mix("#F6F3EC", brand.carbon, 0.09),
+  text: brand.carbon,
+  rule: brand.carbon,
+  surface: brand.blanco,
+  surfaceAlt: "#F3F1FA",
+  line: brand.carbon,
+  accent: "#5D5CC4",
+  onAccent: brand.blanco,
+  accentText: "#4B4AB0",
+  accentSoft: creative.lavandaSuave,
+  warm: creative.durazno,
+  cool: creative.salvia,
+  alert: narrative.light.error,
+  chip: brand.carbon,
+  onChip: brand.blanco,
+  capBg: brand.blanco,
+  capText: brand.carbon,
+  capActive: "#5D5CC4",
+  onCapActive: brand.blanco,
+  dark: false,
+  captions: "pill",
+  ...narrative.light,
+};
+
 /** Paletas por serie. La primera de cada serie es la predeterminada. */
 export const seriesPalettes = {
+  presentacion: { FC: flowClaro },
   explicadoFacil: {
     base,
     A: softCreative,

@@ -1,0 +1,32 @@
+{
+  "_doc": "Narración de «Tu próximo cliente ya te escribió» (reel de presentación EGORA, v1). Cada línea es una escena; la composición se sincroniza con el manifiesto que genera `npm run voice`.",
+  "lang": "es-419",
+  "inicio": 0.35,
+  "lines": [
+    {
+      "id": "gancho",
+      "text": "Te piden una cotización. Te mandan una foto. Y empieza el interrogatorio.",
+      "pausa": 0.45
+    },
+    {
+      "id": "preguntas",
+      "text": "¿Qué necesitas? ¿Dónde sería? ¿Para cuándo?",
+      "pausa": 0.7
+    },
+    {
+      "id": "imagina",
+      "text": "Ahora imagina que esa persona ya vio tus trabajos y te escribe con lo que quiere, dónde lo necesita y para cuándo.",
+      "pausa": 1.4
+    },
+    {
+      "id": "somos",
+      "text": "Somos EGORA Technologies. Creamos páginas web, apps y sistemas para que sea más fácil trabajar contigo y manejar tu negocio.",
+      "pausa": 0.6
+    },
+    {
+      "id": "cierre",
+      "text": "Cuéntanos qué quieres mejorar en tu negocio.",
+      "pausa": 0.4
+    }
+  ]
+}

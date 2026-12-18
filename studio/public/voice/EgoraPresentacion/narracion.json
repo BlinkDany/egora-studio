@@ -1,0 +1,394 @@
+{
+  "piece": "EgoraPresentacion",
+  "provider": "gemini",
+  "voice": "Achird",
+  "speed": 1.1,
+  "lang": "es-419",
+  "audio": "voice/EgoraPresentacion/narracion.wav",
+  "duration": 28.75,
+  "wordTiming": "frases ancladas a las pausas reales de la voz; palabras estimadas por sílabas dentro de cada frase",
+  "license": {
+    "license": "generada (Gemini API, Términos adicionales de la API de Gemini)",
+    "author": "Voz sintética de Google Gemini TTS, generada por EGORA Studio",
+    "source": "gemini-3.8-flash-tts vía API Interactions (nivel gratuito); voz precompilada, sin clonación",
+    "aiTool": "Gemini TTS",
+    "notes": "Google no reclama la propiedad del audio generado; uso comercial permitido según los términos. En el nivel gratuito Google puede usar las entradas y salidas para mejorar sus productos (no enviar datos sensibles). Voz generada con IA: etiquetar en la plataforma y en el copy."
+  },
+  "lines": [
+    {
+      "id": "gancho",
+      "text": "Te piden una cotización. Te mandan una foto. Y empieza el interrogatorio.",
+      "start": 0.35,
+      "end": 4.84,
+      "words": [
+        {
+          "text": "Te",
+          "start": 0.35,
+          "end": 0.477
+        },
+        {
+          "text": "piden",
+          "start": 0.477,
+          "end": 0.73
+        },
+        {
+          "text": "una",
+          "start": 0.73,
+          "end": 0.983
+        },
+        {
+          "text": "cotización.",
+          "start": 0.983,
+          "end": 1.49
+        },
+        {
+          "text": "Te",
+          "start": 1.99,
+          "end": 2.106
+        },
+        {
+          "text": "mandan",
+          "start": 2.106,
+          "end": 2.337
+        },
+        {
+          "text": "una",
+          "start": 2.337,
+          "end": 2.569
+        },
+        {
+          "text": "foto.",
+          "start": 2.569,
+          "end": 2.8
+        },
+        {
+          "text": "Y",
+          "start": 3.2,
+          "end": 3.349
+        },
+        {
+          "text": "empieza",
+          "start": 3.349,
+          "end": 3.796
+        },
+        {
+          "text": "el",
+          "start": 3.796,
+          "end": 3.945
+        },
+        {
+          "text": "interrogatorio.",
+          "start": 3.945,
+          "end": 4.84
+        }
+      ]
+    },
+    {
+      "id": "preguntas",
+      "text": "¿Qué necesitas? ¿Dónde sería? ¿Para cuándo?",
+      "start": 5.29,
+      "end": 8.13,
+      "words": [
+        {
+          "text": "¿Qué",
+          "start": 5.29,
+          "end": 5.438
+        },
+        {
+          "text": "necesitas?",
+          "start": 5.438,
+          "end": 6.03
+        },
+        {
+          "text": "¿Dónde",
+          "start": 6.56,
+          "end": 6.945
+        },
+        {
+          "text": "sería?",
+          "start": 6.945,
+          "end": 7.33
+        },
+        {
+          "text": "¿Para",
+          "start": 7.66,
+          "end": 7.895
+        },
+        {
+          "text": "cuándo?",
+          "start": 7.895,
+          "end": 8.13
+        }
+      ]
+    },
+    {
+      "id": "imagina",
+      "text": "Ahora imagina que esa persona ya vio tus trabajos y te escribe con lo que quiere, dónde lo necesita y para cuándo.",
+      "start": 8.83,
+      "end": 15.54,
+      "words": [
+        {
+          "text": "Ahora",
+          "start": 8.83,
+          "end": 9.281
+        },
+        {
+          "text": "imagina",
+          "start": 9.281,
+          "end": 9.882
+        },
+        {
+          "text": "que",
+          "start": 9.882,
+          "end": 10.033
+        },
+        {
+          "text": "esa",
+          "start": 10.033,
+          "end": 10.333
+        },
+        {
+          "text": "persona",
+          "start": 10.333,
+          "end": 10.784
+        },
+        {
+          "text": "ya",
+          "start": 10.784,
+          "end": 10.935
+        },
+        {
+          "text": "vio",
+          "start": 10.935,
+          "end": 11.085
+        },
+        {
+          "text": "tus",
+          "start": 11.085,
+          "end": 11.236
+        },
+        {
+          "text": "trabajos",
+          "start": 11.236,
+          "end": 11.687
+        },
+        {
+          "text": "y",
+          "start": 11.687,
+          "end": 11.837
+        },
+        {
+          "text": "te",
+          "start": 11.837,
+          "end": 11.987
+        },
+        {
+          "text": "escribe",
+          "start": 11.987,
+          "end": 12.438
+        },
+        {
+          "text": "con",
+          "start": 12.438,
+          "end": 12.589
+        },
+        {
+          "text": "lo",
+          "start": 12.589,
+          "end": 12.739
+        },
+        {
+          "text": "que",
+          "start": 12.739,
+          "end": 12.889
+        },
+        {
+          "text": "quiere,",
+          "start": 12.889,
+          "end": 13.19
+        },
+        {
+          "text": "dónde",
+          "start": 13.41,
+          "end": 13.765
+        },
+        {
+          "text": "lo",
+          "start": 13.765,
+          "end": 13.942
+        },
+        {
+          "text": "necesita",
+          "start": 13.942,
+          "end": 14.652
+        },
+        {
+          "text": "y",
+          "start": 14.652,
+          "end": 14.83
+        },
+        {
+          "text": "para",
+          "start": 14.83,
+          "end": 15.185
+        },
+        {
+          "text": "cuándo.",
+          "start": 15.185,
+          "end": 15.54
+        }
+      ]
+    },
+    {
+      "id": "somos",
+      "text": "Somos EGORA Technologies. Creamos páginas web, apps y sistemas para que sea más fácil trabajar contigo y manejar tu negocio.",
+      "start": 16.94,
+      "end": 25.49,
+      "words": [
+        {
+          "text": "Somos",
+          "start": 16.94,
+          "end": 17.329
+        },
+        {
+          "text": "EGORA",
+          "start": 17.329,
+          "end": 17.912
+        },
+        {
+          "text": "Technologies.",
+          "start": 17.912,
+          "end": 18.69
+        },
+        {
+          "text": "Creamos",
+          "start": 19.18,
+          "end": 19.59
+        },
+        {
+          "text": "páginas",
+          "start": 19.59,
+          "end": 20.205
+        },
+        {
+          "text": "web,",
+          "start": 20.205,
+          "end": 20.41
+        },
+        {
+          "text": "apps",
+          "start": 20.92,
+          "end": 21.096
+        },
+        {
+          "text": "y",
+          "start": 21.096,
+          "end": 21.272
+        },
+        {
+          "text": "sistemas",
+          "start": 21.272,
+          "end": 21.799
+        },
+        {
+          "text": "para",
+          "start": 21.799,
+          "end": 22.15
+        },
+        {
+          "text": "que",
+          "start": 22.15,
+          "end": 22.326
+        },
+        {
+          "text": "sea",
+          "start": 22.326,
+          "end": 22.502
+        },
+        {
+          "text": "más",
+          "start": 22.502,
+          "end": 22.678
+        },
+        {
+          "text": "fácil",
+          "start": 22.678,
+          "end": 23.029
+        },
+        {
+          "text": "trabajar",
+          "start": 23.029,
+          "end": 23.557
+        },
+        {
+          "text": "contigo",
+          "start": 23.557,
+          "end": 24.084
+        },
+        {
+          "text": "y",
+          "start": 24.084,
+          "end": 24.26
+        },
+        {
+          "text": "manejar",
+          "start": 24.26,
+          "end": 24.787
+        },
+        {
+          "text": "tu",
+          "start": 24.787,
+          "end": 24.963
+        },
+        {
+          "text": "negocio.",
+          "start": 24.963,
+          "end": 25.49
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "text": "Cuéntanos qué quieres mejorar en tu negocio.",
+      "start": 26.09,
+      "end": 28.35,
+      "words": [
+        {
+          "text": "Cuéntanos",
+          "start": 26.09,
+          "end": 26.574
+        },
+        {
+          "text": "qué",
+          "start": 26.574,
+          "end": 26.736
+        },
+        {
+          "text": "quieres",
+          "start": 26.736,
+          "end": 27.059
+        },
+        {
+          "text": "mejorar",
+          "start": 27.059,
+          "end": 27.543
+        },
+        {
+          "text": "en",
+          "start": 27.543,
+          "end": 27.704
+        },
+        {
+          "text": "tu",
+          "start": 27.704,
+          "end": 27.866
+        },
+        {
+          "text": "negocio.",
+          "start": 27.866,
+          "end": 28.35
+        }
+      ]
+    }
+  ]
+}
