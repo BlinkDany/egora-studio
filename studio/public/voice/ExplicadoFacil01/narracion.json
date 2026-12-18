@@ -1,0 +1,578 @@
+{
+  "piece": "ExplicadoFacil01",
+  "provider": "gemini",
+  "voice": "Achird",
+  "speed": 1.1,
+  "lang": "es-419",
+  "audio": "voice/ExplicadoFacil01/narracion.wav",
+  "duration": 33.71,
+  "wordTiming": "frases ancladas a las pausas reales de la voz; palabras estimadas por sílabas dentro de cada frase",
+  "license": {
+    "license": "generada (Gemini API, Términos adicionales de la API de Gemini)",
+    "author": "Voz sintética de Google Gemini TTS, generada por EGORA Studio",
+    "source": "gemini-3.8-flash-tts vía API Interactions (nivel gratuito); voz precompilada, sin clonación",
+    "aiTool": "Gemini TTS",
+    "notes": "Google no reclama la propiedad del audio generado; uso comercial permitido según los términos. En el nivel gratuito Google puede usar las entradas y salidas para mejorar sus productos (no enviar datos sensibles). Voz generada con IA: etiquetar en la plataforma y en el copy."
+  },
+  "lines": [
+    {
+      "id": "gancho",
+      "text": "Si alguna vez pediste comida en un restaurante, ya sabes cómo funciona una API.",
+      "start": 0.12,
+      "end": 4.1,
+      "words": [
+        {
+          "text": "Si",
+          "start": 0.12,
+          "end": 0.246
+        },
+        {
+          "text": "alguna",
+          "start": 0.246,
+          "end": 0.624
+        },
+        {
+          "text": "vez",
+          "start": 0.624,
+          "end": 0.749
+        },
+        {
+          "text": "pediste",
+          "start": 0.749,
+          "end": 1.127
+        },
+        {
+          "text": "comida",
+          "start": 1.127,
+          "end": 1.505
+        },
+        {
+          "text": "en",
+          "start": 1.505,
+          "end": 1.631
+        },
+        {
+          "text": "un",
+          "start": 1.631,
+          "end": 1.756
+        },
+        {
+          "text": "restaurante,",
+          "start": 1.756,
+          "end": 2.26
+        },
+        {
+          "text": "ya",
+          "start": 2.53,
+          "end": 2.661
+        },
+        {
+          "text": "sabes",
+          "start": 2.661,
+          "end": 2.923
+        },
+        {
+          "text": "cómo",
+          "start": 2.923,
+          "end": 3.184
+        },
+        {
+          "text": "funciona",
+          "start": 3.184,
+          "end": 3.577
+        },
+        {
+          "text": "una",
+          "start": 3.577,
+          "end": 3.838
+        },
+        {
+          "text": "API.",
+          "start": 3.838,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "id": "restaurante",
+      "text": "Tú estás en la mesa. La cocina tiene lo que quieres, pero no puedes entrar.",
+      "start": 4.75,
+      "end": 9.6,
+      "words": [
+        {
+          "text": "Tú",
+          "start": 4.75,
+          "end": 4.934
+        },
+        {
+          "text": "estás",
+          "start": 4.934,
+          "end": 5.303
+        },
+        {
+          "text": "en",
+          "start": 5.303,
+          "end": 5.487
+        },
+        {
+          "text": "la",
+          "start": 5.487,
+          "end": 5.671
+        },
+        {
+          "text": "mesa.",
+          "start": 5.671,
+          "end": 6.04
+        },
+        {
+          "text": "La",
+          "start": 6.68,
+          "end": 6.804
+        },
+        {
+          "text": "cocina",
+          "start": 6.804,
+          "end": 7.176
+        },
+        {
+          "text": "tiene",
+          "start": 7.176,
+          "end": 7.424
+        },
+        {
+          "text": "lo",
+          "start": 7.424,
+          "end": 7.548
+        },
+        {
+          "text": "que",
+          "start": 7.548,
+          "end": 7.672
+        },
+        {
+          "text": "quieres,",
+          "start": 7.672,
+          "end": 7.92
+        },
+        {
+          "text": "pero",
+          "start": 8.4,
+          "end": 8.743
+        },
+        {
+          "text": "no",
+          "start": 8.743,
+          "end": 8.914
+        },
+        {
+          "text": "puedes",
+          "start": 8.914,
+          "end": 9.257
+        },
+        {
+          "text": "entrar.",
+          "start": 9.257,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "id": "mesero",
+      "text": "El mesero lleva tu pedido y te trae la respuesta.",
+      "start": 9.95,
+      "end": 12.64,
+      "words": [
+        {
+          "text": "El",
+          "start": 9.95,
+          "end": 10.108
+        },
+        {
+          "text": "mesero",
+          "start": 10.108,
+          "end": 10.583
+        },
+        {
+          "text": "lleva",
+          "start": 10.583,
+          "end": 10.899
+        },
+        {
+          "text": "tu",
+          "start": 10.899,
+          "end": 11.058
+        },
+        {
+          "text": "pedido",
+          "start": 11.058,
+          "end": 11.532
+        },
+        {
+          "text": "y",
+          "start": 11.532,
+          "end": 11.691
+        },
+        {
+          "text": "te",
+          "start": 11.691,
+          "end": 11.849
+        },
+        {
+          "text": "trae",
+          "start": 11.849,
+          "end": 12.007
+        },
+        {
+          "text": "la",
+          "start": 12.007,
+          "end": 12.165
+        },
+        {
+          "text": "respuesta.",
+          "start": 12.165,
+          "end": 12.64
+        }
+      ]
+    },
+    {
+      "id": "carta",
+      "text": "Pero solo puedes pedir lo que está en la carta, y como dice la carta.",
+      "start": 12.94,
+      "end": 16.77,
+      "words": [
+        {
+          "text": "Pero",
+          "start": 12.94,
+          "end": 13.21
+        },
+        {
+          "text": "solo",
+          "start": 13.21,
+          "end": 13.48
+        },
+        {
+          "text": "puedes",
+          "start": 13.48,
+          "end": 13.75
+        },
+        {
+          "text": "pedir",
+          "start": 13.75,
+          "end": 14.02
+        },
+        {
+          "text": "lo",
+          "start": 14.02,
+          "end": 14.155
+        },
+        {
+          "text": "que",
+          "start": 14.155,
+          "end": 14.29
+        },
+        {
+          "text": "está",
+          "start": 14.29,
+          "end": 14.56
+        },
+        {
+          "text": "en",
+          "start": 14.56,
+          "end": 14.695
+        },
+        {
+          "text": "la",
+          "start": 14.695,
+          "end": 14.83
+        },
+        {
+          "text": "carta,",
+          "start": 14.83,
+          "end": 15.1
+        },
+        {
+          "text": "y",
+          "start": 15.42,
+          "end": 15.589
+        },
+        {
+          "text": "como",
+          "start": 15.589,
+          "end": 15.926
+        },
+        {
+          "text": "dice",
+          "start": 15.926,
+          "end": 16.264
+        },
+        {
+          "text": "la",
+          "start": 16.264,
+          "end": 16.432
+        },
+        {
+          "text": "carta.",
+          "start": 16.433,
+          "end": 16.77
+        }
+      ]
+    },
+    {
+      "id": "definicion",
+      "text": "Eso es una API: las reglas para que una app le pida algo a un servidor, y qué respuesta va a recibir.",
+      "start": 17.22,
+      "end": 23.16,
+      "words": [
+        {
+          "text": "Eso",
+          "start": 17.22,
+          "end": 17.549
+        },
+        {
+          "text": "es",
+          "start": 17.549,
+          "end": 17.713
+        },
+        {
+          "text": "una",
+          "start": 17.713,
+          "end": 18.041
+        },
+        {
+          "text": "API:",
+          "start": 18.041,
+          "end": 18.37
+        },
+        {
+          "text": "las",
+          "start": 18.77,
+          "end": 18.913
+        },
+        {
+          "text": "reglas",
+          "start": 18.913,
+          "end": 19.198
+        },
+        {
+          "text": "para",
+          "start": 19.198,
+          "end": 19.483
+        },
+        {
+          "text": "que",
+          "start": 19.483,
+          "end": 19.626
+        },
+        {
+          "text": "una",
+          "start": 19.626,
+          "end": 19.911
+        },
+        {
+          "text": "app",
+          "start": 19.911,
+          "end": 20.054
+        },
+        {
+          "text": "le",
+          "start": 20.054,
+          "end": 20.196
+        },
+        {
+          "text": "pida",
+          "start": 20.196,
+          "end": 20.482
+        },
+        {
+          "text": "algo",
+          "start": 20.482,
+          "end": 20.767
+        },
+        {
+          "text": "a",
+          "start": 20.767,
+          "end": 20.909
+        },
+        {
+          "text": "un",
+          "start": 20.909,
+          "end": 21.052
+        },
+        {
+          "text": "servidor,",
+          "start": 21.052,
+          "end": 21.48
+        },
+        {
+          "text": "y",
+          "start": 21.94,
+          "end": 22.062
+        },
+        {
+          "text": "qué",
+          "start": 22.062,
+          "end": 22.184
+        },
+        {
+          "text": "respuesta",
+          "start": 22.184,
+          "end": 22.55
+        },
+        {
+          "text": "va",
+          "start": 22.55,
+          "end": 22.672
+        },
+        {
+          "text": "a",
+          "start": 22.672,
+          "end": 22.794
+        },
+        {
+          "text": "recibir.",
+          "start": 22.794,
+          "end": 23.16
+        }
+      ]
+    },
+    {
+      "id": "ejemplos",
+      "text": "Así pagas o revisas el clima sin entrar nunca a la cocina.",
+      "start": 23.51,
+      "end": 27.37,
+      "words": [
+        {
+          "text": "Así",
+          "start": 23.51,
+          "end": 23.878
+        },
+        {
+          "text": "pagas",
+          "start": 23.878,
+          "end": 24.245
+        },
+        {
+          "text": "o",
+          "start": 24.245,
+          "end": 24.429
+        },
+        {
+          "text": "revisas",
+          "start": 24.429,
+          "end": 24.98
+        },
+        {
+          "text": "el",
+          "start": 24.98,
+          "end": 25.164
+        },
+        {
+          "text": "clima",
+          "start": 25.164,
+          "end": 25.532
+        },
+        {
+          "text": "sin",
+          "start": 25.532,
+          "end": 25.716
+        },
+        {
+          "text": "entrar",
+          "start": 25.716,
+          "end": 26.083
+        },
+        {
+          "text": "nunca",
+          "start": 26.083,
+          "end": 26.451
+        },
+        {
+          "text": "a",
+          "start": 26.451,
+          "end": 26.635
+        },
+        {
+          "text": "la",
+          "start": 26.635,
+          "end": 26.819
+        },
+        {
+          "text": "cocina.",
+          "start": 26.819,
+          "end": 27.37
+        }
+      ]
+    },
+    {
+      "id": "propina",
+      "text": "Y no, este mesero no cobra propina.",
+      "start": 27.67,
+      "end": 30.45,
+      "words": [
+        {
+          "text": "Y",
+          "start": 27.67,
+          "end": 27.875
+        },
+        {
+          "text": "no,",
+          "start": 27.875,
+          "end": 28.08
+        },
+        {
+          "text": "este",
+          "start": 28.39,
+          "end": 28.765
+        },
+        {
+          "text": "mesero",
+          "start": 28.765,
+          "end": 29.326
+        },
+        {
+          "text": "no",
+          "start": 29.326,
+          "end": 29.514
+        },
+        {
+          "text": "cobra",
+          "start": 29.514,
+          "end": 29.888
+        },
+        {
+          "text": "propina.",
+          "start": 29.888,
+          "end": 30.45
+        }
+      ]
+    },
+    {
+      "id": "firma",
+      "text": "Explicado fácil, con EGORA.",
+      "start": 30.95,
+      "end": 33.11,
+      "words": [
+        {
+          "text": "Explicado",
+          "start": 30.95,
+          "end": 31.697
+        },
+        {
+          "text": "fácil,",
+          "start": 31.697,
+          "end": 32.07
+        },
+        {
+          "text": "con",
+          "start": 32.37,
+          "end": 32.555
+        },
+        {
+          "text": "EGORA.",
+          "start": 32.555,
+          "end": 33.11
+        }
+      ]
+    }
+  ]
+}

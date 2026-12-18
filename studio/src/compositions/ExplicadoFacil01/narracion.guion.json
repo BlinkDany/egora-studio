@@ -1,0 +1,49 @@
+{
+  "_doc": "Guion de narración de Explicado fácil 01 (definitivo, pendiente de aprobación). Cada línea es una escena; la composición se sincroniza con el manifiesto que genera `npm run voice`. «pronunciacion» (opcional) cambia solo lo que lee la voz, no los subtítulos.",
+  "lang": "es-419",
+  "inicio": 0.12,
+  "lines": [
+    {
+      "id": "gancho",
+      "text": "Si alguna vez pediste comida en un restaurante, ya sabes cómo funciona una API.",
+      "pausa": 0.65,
+      "pronunciacion": "Si alguna vez pediste comida en un restaurante, ya sabes cómo funciona una a pe í."
+    },
+    {
+      "id": "restaurante",
+      "text": "Tú estás en la mesa. La cocina tiene lo que quieres, pero no puedes entrar.",
+      "pausa": 0.35
+    },
+    {
+      "id": "mesero",
+      "text": "El mesero lleva tu pedido y te trae la respuesta.",
+      "pausa": 0.3
+    },
+    {
+      "id": "carta",
+      "text": "Pero solo puedes pedir lo que está en la carta, y como dice la carta.",
+      "pausa": 0.45
+    },
+    {
+      "id": "definicion",
+      "text": "Eso es una API: las reglas para que una app le pida algo a un servidor, y qué respuesta va a recibir.",
+      "pausa": 0.35,
+      "pronunciacion": "Eso es una a pe í: las reglas para que una ap le pida algo a un servidor, y qué respuesta va a recibir."
+    },
+    {
+      "id": "ejemplos",
+      "text": "Así pagas o revisas el clima sin entrar nunca a la cocina.",
+      "pausa": 0.3
+    },
+    {
+      "id": "propina",
+      "text": "Y no, este mesero no cobra propina.",
+      "pausa": 0.5
+    },
+    {
+      "id": "firma",
+      "text": "Explicado fácil, con EGORA.",
+      "pausa": 0.6
+    }
+  ]
+}

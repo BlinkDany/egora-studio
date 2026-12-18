@@ -1,0 +1,63 @@
+# Dependencias
+node_modules/
+
+# Salidas de Remotion (renders, bundles)
+studio/renders/
+studio/out/
+studio/build/
+dist/
+
+# Copias generadas desde EGORA/ (se regeneran con `npm run sync:brand`)
+studio/public/brand/
+
+# Copias de seguridad de Blender
+*.blend1
+*.blend2
+*.blend@
+
+# Caché de Python (scripts de Blender)
+__pycache__/
+*.pyc
+
+# Temporales y caché
+*.log
+npm-debug.log*
+.cache/
+.tmp/
+tmp/
+*.tmp
+
+# Credenciales y entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+.npmrc
+
+# Configuración local de Claude Code
+.claude/settings.local.json
+studio/.claude/settings.local.json
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Imágenes de revisión de personajes: reproducibles con los scripts de Blender (D49), demasiado pesadas para git
+docs/personajes/*/hoja-modelo/*/renders/
+docs/personajes/*/hoja-modelo/*/comparativas/*.png
+
+# Narración local (entorno y modelos reproducibles con tools/voice/setup.mjs)
+studio/tools/voice/.venv/
+studio/tools/voice/.venv-chatterbox/
+studio/tools/voice/.cache/
+studio/tools/voice/.env
+
+# Referencias de terceros (solo análisis interno; no versionar)
+docs/estrategia/referencias-2026-12/*.png

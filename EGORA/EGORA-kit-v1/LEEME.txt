@@ -1,0 +1,3 @@
+EGORA Technologies — kit preliminar v1
+SVG con trazados vectoriales y PNG transparentes. Oscuro: para fondos oscuros; claro: para fondos claros. Blanco y negro: una tinta.
+Reconstrucción manual aproximada del concepto generado; no es una vectorización exacta. Wordmark geométrico dibujado y descriptor adaptado de Lato, no Sora/Montserrat. Degradados complementarios a la paleta base. Pendiente aprobación, pruebas de legibilidad y disponibilidad legal.
