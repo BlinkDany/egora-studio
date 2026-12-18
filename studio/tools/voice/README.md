@@ -5,6 +5,7 @@ palabras con tiempos). Cambiar de proveedor o de toma regenera ese manifiesto; l
 
 | Proveedor | Estado | Costo | Notas |
 |---|---|---|---|
+| `gemini` | ✔ Voz de la serie Explicado fácil | $0, nivel gratuito (10 peticiones/día) | `gemini-3.8-flash-tts` vía API Interactions; voz `Achird`; estilo de interpretación aprobado (muestra 04) en `run.mjs`. Clave `GEMINI_API_KEY` en `tools/voice/.env.txt` (ignorado por git). Uso: `npm run voice -- <Pieza> --provider gemini --voice Achird` |
 | `kokoro` | ✔ Implementado | $0, local | Kokoro-82M v1.0 (pesos Apache-2.0), `kokoro-onnx` 0.6.1 (MIT), fonemas espeak-ng `es-419` (vía `espeakng-loader`; espeak-ng es GPL-3.0, se usa como herramienta y no se distribuye). Voces en español: `em_alex`, `ef_dora`, `em_santa` |
 | `azure` | ✘ No implementado | Nivel gratuito, requiere cuenta | Solo con autorización (`docs/estrategia/audio-y-voz.md`) |
 | `archivo` | ✘ No implementado | $0 | Grabación propia + alineación local por palabra |
