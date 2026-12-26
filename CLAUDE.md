@@ -6,6 +6,11 @@
 > principal de identidad, posicionamiento y reglas. Este archivo solo añade las reglas del workspace y
 > las decisiones tomadas después. Responde siempre en español.
 
+## Sincronización (leer al inicio de cada sesión)
+- [`EGORA_MASTER_CONTEXT.md`](EGORA_MASTER_CONTEXT.md): contexto estable de la empresa, compartido con ChatGPT (D63).
+- [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md): estado verificado por área, bloqueos y handoff de la última sesión.
+- Al cerrar una sesión: actualizar PROJECT_STATUS (y el contexto maestro si cambió algo relevante) y registrar las decisiones nuevas aquí abajo.
+
 ## Jerarquía de fuentes
 1. **Decisiones oficiales** registradas en `docs/marca/decisiones.md` (prevalecen en lo que cubren).
 2. `EGORA/CLAUDE.md` y `EGORA/EGORA-Manual-de-marca-v1.pdf`. Si discrepan, ver `docs/marca/hallazgos-v1.md`
@@ -15,6 +20,7 @@
 
 ## Mapa del workspace
 ```
+EGORA_MASTER_CONTEXT.md  contexto maestro compartido (D63) · docs/PROJECT_STATUS.md estado verificado
 EGORA/              ORIGINALES de marca — solo lectura. No mover, renombrar, editar ni borrar.
 docs/marca/         decisiones.md (oficial) · registros-creativos.md · hallazgos-v1.md
 docs/estrategia/    propuestas de series y calendarios (no publicados)
@@ -32,7 +38,8 @@ es central y EGORA Studio vive en `studio/` (decisión 2026-12-09). No crear car
   es una copia generada por `npm run sync:brand`; `studio/src/brand/logo-data.ts` también es generado.
 - No inventar recursos gráficos si existen archivos oficiales. Placeholders solo etiquetados.
 - Git local únicamente: no añadir remotos ni publicar sin autorización.
-- Sin backend, base de datos, servidores ni interfaz propia mientras no se apruebe.
+- Sin backend, base de datos, servidores ni interfaz propia mientras no se apruebe. Las webs (construcción, sitio oficial)
+  van en repositorios aparte con Next.js + TypeScript + Tailwind, estáticas (D64).
 - Distinguir siempre en las respuestas: hecho confirmado · propuesta · decisión pendiente.
 
 ## Producción de contenido
@@ -40,7 +47,8 @@ Cada pieza pertenece a un **registro creativo** (A corporativo · B historias ·
 `docs/marca/registros-creativos.md`. La identidad de marca es fija; la dirección creativa del contenido para
 redes es libre dentro de esos invariantes. BrandFilm001 es solo la referencia del registro A.
 
-Para pedir un video con una sola instrucción usa la skill **`content-producer`**; coordina al resto:
+Hay 12 skills EGORA en `.claude/skills/` (D9 contaba 8 + `content-producer`; después se añadieron `asset-integrator`,
+`character-designer` y `character-animator`). Para pedir un video con una sola instrucción usa la skill **`content-producer`**; coordina al resto:
 
 `content-strategist` → `script-writer` → `art-director` → `motion-designer` → ⛔ aprobación 1 →
 `video-creator` → `brand-guardian` → ⛔ aprobación 2 → `video-exporter` → `social-copywriter`

@@ -119,3 +119,12 @@ sobre discrepancias entre CLAUDE.md y el manual. Añadir nuevas decisiones al fi
 | # | Tema | Decisión |
 |---|---|---|
 | D62 | Explicado fácil 01 | Se aprueban la dirección artística definitiva, la composición, las animaciones y la estructura narrativa. Voz: **Gemini TTS «Achird»** (muestra 04, `gemini-3.8-flash-tts`, nivel gratuito). Paleta: **MC, oscuro expresivo**. Se autoriza el render definitivo con música y efectos que no compitan con la voz. Sin gastos ni publicación automática; NOVA sigue en pausa. La publicación queda pendiente de la revisión final del video. |
+
+## 2026-12-25 — Sincronización con el contexto maestro
+
+| # | Tema | Decisión |
+|---|---|---|
+| D63 | Contexto maestro | `EGORA_MASTER_CONTEXT.md` (raíz de este repositorio, v1.1) es la referencia central para sincronizar el trabajo entre ChatGPT, Claude y Esteban. El estado verificado por área vive en `docs/PROJECT_STATUS.md`. Este registro (`decisiones.md`) sigue siendo la fuente oficial de decisiones; los IDs DEC-M del contexto maestro solo las resumen. La v1.0 original se conserva sin cambios fuera del repositorio. |
+| D64 | Stack web | Las webs de clientes (empezando por la landing de construcción) y el sitio oficial de EGORA se construyen con **Next.js + TypeScript + Tailwind CSS**, como sitios estáticos y **sin backend** por ahora. Viven en repositorios separados de EGORA Studio (D10 sigue vigente para `studio/`). Sin despliegue, dominio ni servicios externos sin autorización. |
+| D65 | NOVA | Se reconfirma la pausa de D49. Podría retomarse más adelante en una sesión paralela, solo con autorización expresa. No bloquea contenido ni webs. |
+| D66 | Git y GitHub | Sustituye a D11 y a D31: el repositorio se publica en GitHub (`origin`). La rama `main` **no contiene** los archivos de NOVA (modelos `.blend`, hoja de modelo, referencias, canon y scripts de Blender del personaje). NOVA vive en la rama `nova`, creada a partir de `main`. El historial local anterior se conserva en la rama local `respaldo/main-local-2026-12-17` (no publicada). Commits y push solo con autorización expresa del fundador. |
