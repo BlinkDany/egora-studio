@@ -1,0 +1,260 @@
+{
+  "_doc": "Cubierta de NOVA, blockout v3: capucha hard surface con VÉRTICES COLOCADOS A MANO contra las referencias (no es una superficie paramétrica). Cada vértice: 'tpo' = [θ, φ, desplazamiento] sobre la carcasa de la cabeza (θ 0 = frente, +90 = izquierda del personaje; φ elevación), o 'xyz' en coordenadas del cuerpo normalizadas. Las caras son triángulos planos elegidos como pliegues intencionales; se agrupan en placas separables (modularidad para la transformación). La validación de holgura solo empuja vértices hacia fuera si una cara atraviesa la carcasa o el visor, e informa de cada ajuste en cubierta-validacion.json.",
+  "espesor": 0.02,
+  "bisel": 0.006,
+  "junta": 0.0035,
+  "holgura": 0.022,
+  "holgura_visor": 0.024,
+  "vertices": {
+    "P": {
+      "xyz": [
+        0,
+        0.04,
+        0.93
+      ],
+      "nota": "ápice, algo retrasado"
+    },
+    "KT": {
+      "tpo": [
+        4,
+        54,
+        0.06
+      ],
+      "nota": "vértice superior de la cometa"
+    },
+    "KL": {
+      "tpo": [
+        -56,
+        27,
+        0.012
+      ],
+      "nota": "esquina derecha del personaje de la cometa"
+    },
+    "T": {
+      "tpo": [
+        10,
+        22,
+        0.02
+      ],
+      "nota": "punta de la cometa sobre el visor, desplazada a la izquierda del personaje (concepto)"
+    },
+    "KR": {
+      "tpo": [
+        60,
+        25,
+        0.012
+      ],
+      "nota": "esquina izquierda del personaje de la cometa"
+    },
+    "ML": {
+      "tpo": [
+        106,
+        50,
+        0.075
+      ],
+      "nota": "pliegue lateral izquierdo (asimétrico respecto a MR)"
+    },
+    "SL": {
+      "tpo": [
+        97,
+        14,
+        0.012
+      ],
+      "nota": "faldón izquierdo, apoyado sobre el módulo"
+    },
+    "BL": {
+      "tpo": [
+        143,
+        20,
+        0.012
+      ]
+    },
+    "MB": {
+      "tpo": [
+        180,
+        50,
+        0.075
+      ],
+      "nota": "pliegue trasero"
+    },
+    "B": {
+      "tpo": [
+        182,
+        10,
+        0.012
+      ],
+      "nota": "faldón trasero, continúa en la franja lavanda"
+    },
+    "BR": {
+      "tpo": [
+        -140,
+        18,
+        0.012
+      ]
+    },
+    "MR": {
+      "tpo": [
+        -88,
+        54,
+        0.08
+      ],
+      "nota": "pliegue lateral derecho, más alto: asimetría"
+    },
+    "SR": {
+      "tpo": [
+        -96,
+        14,
+        0.012
+      ],
+      "nota": "faldón derecho, apoyado sobre el módulo"
+    }
+  },
+  "placas": [
+    {
+      "nombre": "origami_front",
+      "caras": [
+        [
+          "KT",
+          "KL",
+          "T"
+        ],
+        [
+          "KT",
+          "T",
+          "KR"
+        ]
+      ],
+      "nota": "cometa frontal con pliegue central KT–T"
+    },
+    {
+      "nombre": "origami_crown_L",
+      "caras": [
+        [
+          "P",
+          "KT",
+          "ML"
+        ],
+        [
+          "KT",
+          "KR",
+          "ML"
+        ],
+        [
+          "ML",
+          "KR",
+          "SL"
+        ],
+        [
+          "ML",
+          "SL",
+          "BL"
+        ],
+        [
+          "P",
+          "ML",
+          "MB"
+        ],
+        [
+          "ML",
+          "BL",
+          "MB"
+        ]
+      ]
+    },
+    {
+      "nombre": "origami_back",
+      "caras": [
+        [
+          "MB",
+          "BL",
+          "B"
+        ],
+        [
+          "MB",
+          "B",
+          "BR"
+        ]
+      ]
+    },
+    {
+      "nombre": "origami_crown_R",
+      "caras": [
+        [
+          "P",
+          "MB",
+          "MR"
+        ],
+        [
+          "MB",
+          "BR",
+          "MR"
+        ],
+        [
+          "MR",
+          "BR",
+          "SR"
+        ],
+        [
+          "MR",
+          "SR",
+          "KL"
+        ],
+        [
+          "P",
+          "MR",
+          "KT"
+        ],
+        [
+          "KT",
+          "MR",
+          "KL"
+        ]
+      ]
+    }
+  ],
+  "aleta": {
+    "nombre": "origami_fin_R",
+    "cara": [
+      "P",
+      "MB",
+      "MR"
+    ],
+    "bisagra": 0.4,
+    "largo": 0.13,
+    "giro_grados": 28,
+    "contorno": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0.96,
+        0.45
+      ],
+      [
+        0.8,
+        0.8
+      ],
+      [
+        0.52,
+        1
+      ],
+      [
+        0.24,
+        0.86
+      ],
+      [
+        0.05,
+        0.5
+      ]
+    ],
+    "nota": "pliegue levantado desde la placa trasera derecha (bisagra paralela a MB–MR), contorno redondeado"
+  },
+  "holgura_borde": -0.01,
+  "_doc_borde": "holgura_borde: por debajo de phi_placas (fuera del visor) el borde de la capucha puede encajarse en la carcasa: así se integra en la cabeza en lugar de apoyarse encima.",
+  "margen_visor": 1.35
+}

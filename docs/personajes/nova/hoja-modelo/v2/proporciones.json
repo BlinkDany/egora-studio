@@ -1,0 +1,634 @@
+{
+  "_doc": "Blockout v2 de NOVA. Fuente única de build_blockout_v2.py. Geometría en unidades NORMALIZADAS (altura 1.0 = punta del propulsor a pico de la cubierta); `escala_m` convierte a metros en nova_root (D43: 45 cm sin la levitación). Ángulos: θ azimut en grados (0 = frente, −Y; +90 = izquierda del personaje, +X; ±180 = espalda), φ elevación en grados (−90 abajo, +90 arriba). Las superficies son superelipsoides; las placas son superficies curvas con pliegues, separadas por juntas.",
+  "version": "blockout-v2",
+  "escala_m": 0.45,
+  "hover": 0.1,
+  "cabeza": {
+    "centro_z": 0.67,
+    "radios": [
+      0.3,
+      0.276
+    ],
+    "radio_sup": 0.22,
+    "radio_inf": 0.262,
+    "exponente": 2.5,
+    "afinado_inferior": 0.07,
+    "nucleo_oscuro_offset": -0.016,
+    "placa": {
+      "espesor": 0.014,
+      "junta_grados": 2,
+      "bisel": 0.003
+    },
+    "cuello_z": 0.415
+  },
+  "visor": {
+    "centro": [
+      0,
+      -6
+    ],
+    "semiejes": [
+      56,
+      37
+    ],
+    "exponente": 2.6,
+    "offset_borde": 0.005,
+    "abombado": 0.016,
+    "aro": {
+      "offset": 0.009,
+      "radio": 0.011
+    }
+  },
+  "placas_rostro": {
+    "_doc": "Anillo de placas plateadas alrededor del visor (mejillas, frente, mentón). Borde interior = contorno del visor; borde exterior = superelipse (θ 90°, φ 64°). Rangos en ángulo α alrededor del visor (0 = izquierda del personaje, 90 = arriba).",
+    "exterior": {
+      "semiejes": [
+        90,
+        64
+      ],
+      "exponente": 8
+    },
+    "segmentos": [
+      {
+        "nombre": "face_plate_brow",
+        "alfa": [
+          43,
+          137
+        ],
+        "pliegue": 0
+      },
+      {
+        "nombre": "face_plate_cheek_L",
+        "alfa": [
+          -38,
+          41
+        ],
+        "pliegue": 0.012
+      },
+      {
+        "nombre": "face_plate_cheek_R",
+        "alfa": [
+          139,
+          218
+        ],
+        "pliegue": 0.012
+      },
+      {
+        "nombre": "face_plate_chin",
+        "alfa": [
+          220,
+          322
+        ],
+        "pliegue": 0.008
+      }
+    ]
+  },
+  "placas_traseras": {
+    "_doc": "Distribución trasera de la ficha: franja lavanda central, placas plateadas a los lados divididas por una junta horizontal, ranura luminosa al pie de la franja.",
+    "franja": {
+      "theta": [
+        169,
+        191
+      ],
+      "phi": [
+        -34,
+        64
+      ],
+      "offset": 0.004
+    },
+    "laterales": [
+      {
+        "nombre": "back_plate_upper_L",
+        "theta": [
+          92,
+          167
+        ],
+        "phi": [
+          -17,
+          64
+        ]
+      },
+      {
+        "nombre": "back_plate_lower_L",
+        "theta": [
+          92,
+          167
+        ],
+        "phi": [
+          -64,
+          -21
+        ]
+      },
+      {
+        "nombre": "back_plate_upper_R",
+        "theta": [
+          193,
+          268
+        ],
+        "phi": [
+          -17,
+          64
+        ]
+      },
+      {
+        "nombre": "back_plate_lower_R",
+        "theta": [
+          193,
+          268
+        ],
+        "phi": [
+          -64,
+          -21
+        ]
+      }
+    ],
+    "base": {
+      "phi": -66
+    },
+    "ranura": {
+      "theta": [
+        172,
+        188
+      ],
+      "phi": [
+        -40,
+        -36
+      ]
+    }
+  },
+  "cubierta": {
+    "_doc": "Pétalos origami: cada uno va del borde inferior (polilínea en V) al ápice; pliegue en cresta en su eje, valles en las juntas. El pico sube con `pico`.",
+    "offset_base": 0.022,
+    "espesor": 0.018,
+    "pliegue": 0.03,
+    "pico": {
+      "desde_phi": 28,
+      "altura": 0.075,
+      "potencia": 1.6
+    },
+    "petalos": [
+      {
+        "nombre": "origami_front",
+        "borde": [
+          [
+            -58,
+            27
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            58,
+            27
+          ]
+        ],
+        "pliegue": 0.036
+      },
+      {
+        "nombre": "origami_side_L",
+        "borde": [
+          [
+            61,
+            28
+          ],
+          [
+            92,
+            20
+          ],
+          [
+            124,
+            29
+          ]
+        ],
+        "pliegue": 0.012
+      },
+      {
+        "nombre": "origami_back",
+        "borde": [
+          [
+            127,
+            28
+          ],
+          [
+            180,
+            16
+          ],
+          [
+            233,
+            28
+          ]
+        ]
+      },
+      {
+        "nombre": "origami_side_R",
+        "borde": [
+          [
+            236,
+            29
+          ],
+          [
+            268,
+            20
+          ],
+          [
+            299,
+            28
+          ]
+        ],
+        "pliegue": 0.012
+      }
+    ],
+    "aleta": {
+      "nombre": "origami_fin_R",
+      "theta": [
+        -166,
+        -118
+      ],
+      "phi_base": 36,
+      "phi_punta": 60,
+      "elevacion": 0.04,
+      "potencia": 1.4
+    },
+    "planitud": 0.85,
+    "holgura": 0.022
+  },
+  "modulos_laterales": {
+    "theta": 90,
+    "phi": -12,
+    "hundimiento": 0.03,
+    "perfil_carcasa": [
+      [
+        0,
+        0
+      ],
+      [
+        0.137,
+        0
+      ],
+      [
+        0.1391,
+        0.057
+      ],
+      [
+        0.1305,
+        0.082
+      ],
+      [
+        0.1156,
+        0.09
+      ],
+      [
+        0.1049,
+        0.088
+      ],
+      [
+        0.0963,
+        0.094
+      ],
+      [
+        0.0942,
+        0.124
+      ],
+      [
+        0.0856,
+        0.134
+      ],
+      [
+        0.0728,
+        0.132
+      ],
+      [
+        0.0685,
+        0.116
+      ],
+      [
+        0,
+        0.116
+      ]
+    ],
+    "anillo_lavanda": {
+      "radio": 0.104,
+      "altura": 0.093,
+      "grosor": 0.009
+    },
+    "anillo_luz": {
+      "radio": 0.06,
+      "altura": 0.119,
+      "grosor": 0.005
+    },
+    "lente": {
+      "radio": 0.068,
+      "altura": 0.1165
+    }
+  },
+  "rostro_marcador": {
+    "_doc": "MARCADOR TEMPORAL del rostro (expresión alegría). El rostro definitivo es dinámico, por código (D43: sin boca física, rubor dinámico).",
+    "ojos": [
+      [
+        -20,
+        -1
+      ],
+      [
+        20,
+        -1
+      ]
+    ],
+    "semiejes": [
+      10,
+      9
+    ],
+    "grosor": 0.0075
+  },
+  "torso": {
+    "centro_z": 0.295,
+    "radios": [
+      0.2,
+      0.175
+    ],
+    "radio_sup": 0.1,
+    "radio_inf": 0.125,
+    "exponente": 2.3,
+    "afinado_inferior": 0.62,
+    "gema_escala": 0.9,
+    "placa": {
+      "espesor": 0.014,
+      "offset": 0.006,
+      "pliegue": 0.016
+    },
+    "abertura_frontal": {
+      "theta": 27,
+      "phi": [
+        -36,
+        30
+      ]
+    },
+    "placas": [
+      {
+        "nombre": "torso_collar_F",
+        "borde_inf": [
+          [
+            -26,
+            34
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            26,
+            34
+          ]
+        ],
+        "phi_sup": 74
+      },
+      {
+        "nombre": "torso_plate_FL",
+        "theta": [
+          29,
+          104
+        ],
+        "phi": [
+          -58,
+          74
+        ],
+        "sesgo": 16
+      },
+      {
+        "nombre": "torso_plate_FR",
+        "theta": [
+          -104,
+          -29
+        ],
+        "phi": [
+          -58,
+          74
+        ],
+        "sesgo": -16
+      },
+      {
+        "nombre": "torso_plate_BL",
+        "theta": [
+          106,
+          178
+        ],
+        "phi": [
+          -62,
+          74
+        ],
+        "sesgo": 0
+      },
+      {
+        "nombre": "torso_plate_BR",
+        "theta": [
+          182,
+          254
+        ],
+        "phi": [
+          -62,
+          74
+        ],
+        "sesgo": 0
+      }
+    ],
+    "planitud": 0.75
+  },
+  "nucleo": {
+    "centro": [
+      0,
+      -0.155,
+      0.285
+    ],
+    "lado": 0.064,
+    "cristal_escala": 0.62,
+    "giro": [
+      35,
+      0,
+      45
+    ]
+  },
+  "propulsor": {
+    "_doc": "Módulo separado (ficha) con la estructura de anillos del concepto: anillo de luz superior, cuenco y cúpula de luz.",
+    "z_superior": 0.135,
+    "anillo_luz": {
+      "z": 0.135,
+      "radio_int": 0.05,
+      "radio_ext": 0.088,
+      "espesor": 0.008
+    },
+    "cuenco": [
+      [
+        0.094,
+        0.128
+      ],
+      [
+        0.098,
+        0.122
+      ],
+      [
+        0.09,
+        0.09999999999999999
+      ],
+      [
+        0.07,
+        0.074
+      ],
+      [
+        0.042,
+        0.060000000000000005
+      ],
+      [
+        0.036,
+        0.066
+      ],
+      [
+        0.062,
+        0.08
+      ],
+      [
+        0.08,
+        0.104
+      ],
+      [
+        0.084,
+        0.122
+      ]
+    ],
+    "aro_cuenco": {
+      "radio": 0.093,
+      "z": 0.127,
+      "grosor": 0.006
+    },
+    "cupula": {
+      "radio": 0.042,
+      "z": 0.06,
+      "alto": 0.058
+    }
+  },
+  "brazos": {
+    "hombro": {
+      "x": 0.222,
+      "z": 0.345,
+      "radio": 0.04,
+      "apertura_grados": 21
+    },
+    "brazo_superior": {
+      "radio": 0.025,
+      "largo": 0.06
+    },
+    "codo_d": 0.05,
+    "manga": {
+      "_doc": "Carcasa envolvente ligeramente cónica (perfil revolucionado, cerrado, con espesor y boca inferior abierta). Medidas locales desde el codo, hacia −Z.",
+      "perfil": [
+        [
+          0.03,
+          0
+        ],
+        [
+          0.055,
+          -0.008
+        ],
+        [
+          0.07,
+          -0.03
+        ],
+        [
+          0.078,
+          -0.07
+        ],
+        [
+          0.083,
+          -0.12
+        ],
+        [
+          0.084,
+          -0.15
+        ],
+        [
+          0.078,
+          -0.168
+        ],
+        [
+          0.068,
+          -0.172
+        ],
+        [
+          0.064,
+          -0.16
+        ],
+        [
+          0.066,
+          -0.1
+        ],
+        [
+          0.058,
+          -0.04
+        ],
+        [
+          0.04,
+          -0.022
+        ],
+        [
+          0.026,
+          -0.018
+        ]
+      ],
+      "aro": {
+        "z": -0.163,
+        "radio": 0.081,
+        "grosor": 0.007
+      }
+    },
+    "muneca_d": 0.14,
+    "mano": {
+      "palma": [
+        0.042,
+        0.08,
+        0.065
+      ],
+      "palma_centro_z": -0.04,
+      "dedos": [
+        {
+          "y": -0.026
+        },
+        {
+          "y": 0
+        },
+        {
+          "y": 0.026
+        }
+      ],
+      "falanges": [
+        0.034,
+        0.03
+      ],
+      "radio_dedo": 0.0145,
+      "curvatura_grados": [
+        12,
+        22
+      ],
+      "pulgar": {
+        "base": [
+          0.01,
+          -0.045,
+          -0.03
+        ],
+        "falanges": [
+          0.03,
+          0.026
+        ],
+        "apertura_grados": 38,
+        "curvatura_grados": [
+          10,
+          18
+        ]
+      }
+    }
+  },
+  "colores": {
+    "_doc": "D43. Violeta luminoso: tono de la ficha (#B78CFF) como valor provisional; hex definitivo pendiente.",
+    "lavanda": "#8585D9",
+    "plata": "#C5C7CE",
+    "carbon": "#111216",
+    "violeta_luminoso": "#B78CFF"
+  }
+}

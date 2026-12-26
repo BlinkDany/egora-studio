@@ -1,0 +1,50 @@
+{
+  "_doc": "Proporciones del blockout v1 de NOVA. Fuente única que lee studio/tools/blender/characters/nova/build_blockout_v1.py (histórico). Unidades: metros (altura total normalizada a 1.0, escala real pendiente: D-P6). Ejes Blender: Z arriba, frente hacia -Y; X+ = izquierda del personaje. Origen z=0 = punta inferior del propulsor; el personaje levita `hover` sobre el suelo. Medidas extraídas por análisis de silueta de la vista frontal y lateral de nova-character-sheet-v1 (177 px = 1.0) y contrastadas con nova-concept-original. Ver analisis.md.",
+  "version": "blockout-v1",
+  "altura_total": 1.0,
+  "hover": 0.10,
+  "cabeza": {
+    "carcasa": { "centro_z": 0.67, "radios": [0.30, 0.28, 0.265] },
+    "visor": { "centro_z": 0.655, "semiancho": 0.255, "semialto": 0.165, "abombado": 0.022, "marco": 0.028 },
+    "cubierta": {
+      "pico": [0.0, 0.04, 1.0],
+      "punta_frontal": [0.0, -0.318, 0.73],
+      "hombro_frontal": [0.225, -0.25, 0.80],
+      "lateral": [0.315, -0.02, 0.765],
+      "trasera_lateral": [0.255, 0.225, 0.725],
+      "trasera": [0.0, 0.305, 0.70],
+      "anillo_medio": { "frontal": [0.0, -0.245, 0.915], "hombro_frontal": [0.165, -0.2, 0.925], "lateral": [0.205, 0.0, 0.915], "trasera_lateral": [0.15, 0.17, 0.9], "trasera": [0.0, 0.215, 0.89] },
+      "espesor": 0.025
+    },
+    "aleta": { "vertices": [[-0.13, 0.11, 0.905], [-0.265, 0.09, 0.975], [-0.235, 0.215, 0.86]], "espesor": 0.022, "lado": "derecho del personaje (-X)" },
+    "modulos_laterales": { "radio": 0.13, "espesor": 0.09, "centro_x": 0.37, "centro_z": 0.62, "anillo_radio": 0.085, "anillo_grosor": 0.017, "lente_radio": 0.06 },
+    "cuello": { "radio": 0.065, "z": [0.40, 0.445] }
+  },
+  "cuerpo_concepto": {
+    "_doc": "Variante según la imagen conceptual (prioridad 1): cuerpo-gema facetado oscuro envuelto por placas plateadas tipo origami, núcleo cúbico visible al frente, propulsor en disco separado.",
+    "gema": { "centro_z": 0.255, "radios": [0.195, 0.165, 0.16], "afilado_inferior": 0.55 },
+    "placas": { "desfase": 0.022, "espesor": 0.018 },
+    "nucleo_cubo": { "lado": 0.075, "centro": [0.0, -0.15, 0.275] },
+    "propulsor": { "z": 0.025, "radio": 0.085, "alto": 0.035 }
+  },
+  "cuerpo_ficha": {
+    "_doc": "Variante según la ficha (prioridad 2): collar facetado, núcleo esférico expuesto, cuenco inferior facetado y punta propulsora.",
+    "collar": { "z": [0.335, 0.398], "radios_sup": [0.205, 0.15], "radios_inf": [0.15, 0.11], "punta_frontal": [0.0, -0.13, 0.31] },
+    "nucleo_esfera": { "radio": 0.072, "centro_z": 0.278 },
+    "cuenco": { "borde_z": 0.215, "radios": [0.14, 0.12, 0.135] },
+    "punta": { "z": [0.0, 0.068], "radio": 0.055 }
+  },
+  "brazos": {
+    "hombro": { "radio": 0.045, "x": 0.228, "z": 0.33 },
+    "brazo_superior": { "radio": 0.03, "largo": 0.05 },
+    "manga": { "radio": 0.078, "largo": 0.16, "centro_x": 0.305, "centro_z": 0.235, "inclinacion_grados": 18 },
+    "mano": { "palma": [0.085, 0.06, 0.075], "dedos": 3, "pulgar": true, "radio_dedo": 0.02, "largo_dedo": 0.06 }
+  },
+  "colores": {
+    "_doc": "Blockout: paleta corporativa (D19 no aplica). Tonos derivados documentados en desviaciones.md.",
+    "plata": "#C5C7CE",
+    "lavanda": "#8585D9",
+    "carbon": "#111216",
+    "gema_oscura": "#343550"
+  }
+}
