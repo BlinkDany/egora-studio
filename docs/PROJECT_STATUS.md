@@ -1,6 +1,6 @@
 # EGORA — Estado del proyecto (evidencia verificada)
 
-**Última actualización:** 2026-12-25 · **Autor:** Claude Code (auditoría de solo lectura, autorizada por Esteban)
+**Última actualización:** 2026-12-26 · **Autor:** Claude Code (auditoría del 2026-12-25 + web de construcción del 2026-12-26)
 **Contexto estable:** [`EGORA_MASTER_CONTEXT.md`](../EGORA_MASTER_CONTEXT.md) · **Decisiones oficiales:** [`docs/marca/decisiones.md`](marca/decisiones.md)
 
 > Solo se registra lo comprobado con un archivo, commit, prueba o confirmación del fundador. «REPORTADO» = lo dice Esteban o una IA, pero todavía no hay evidencia en el repo.
@@ -10,7 +10,7 @@
 | Repo | Ruta | Rama / HEAD | Remoto | Notas |
 |---|---|---|---|---|
 | egora-studio | `C:\GitHub\egora-studio` | `main` (sin NOVA) y `nova` (= `main` + archivos de NOVA) | `origin` = `github.com/BlinkDany/egora-studio`; las dos ramas están publicadas (D66) | Hasta el 2026-12-25, `main` local (con NOVA) y `origin/main` (compactado, sin NOVA) tenían historias paralelas. Se reconcilió así: `main` = `origin/main` + reel + sincronización; NOVA va en la rama `nova`; el historial anterior queda en la rama local `respaldo/main-local-2026-12-17`. `publicacion` es una rama local obsoleta (= antiguo `origin/main`). Sin commitear: `AGENTS.md` y `.agents/` (D39, no tocar). |
-| Web de construcción | — | — | — | **No existe** (stack aprobado en D64). |
+| Web de construcción | `C:\GitHub\egora-construccion` | `main` @ `fbff01a` | `origin` = `github.com/BlinkDany/egora-construccion`, publicado el 2026-12-26 (push por SSH en el puerto 443, porque el 22 está bloqueado en esta red) | **Prototipo v0 con datos ficticios**: Next.js 16.5 + TS + Tailwind 4, export estático, pnpm con `minimumReleaseAge` de 7 días, interfaz 100 % shadcn/ui (radix-nova). Rediseñado el 2026-12-26 con la skill ui-ux-pro-max (grafito + naranja de seguridad, hero con foto, portafolio en mosaico con lightbox, preguntas frecuentes). Fotos ilustrativas de Unsplash con créditos. Sin desplegar; `noindex`. Ver su README. |
 | Sitio oficial EGORA | — | — | — | **No existe** (stack aprobado en D64). |
 
 Originales de marca: `egora-studio/EGORA/` (solo lectura), copia en `C:\Users\Usuario\Downloads\EGORA\`.
@@ -28,7 +28,7 @@ F03–F08 (catálogo EG-02, demo de solicitudes, conceptos web, guiones de La ú
 | Contacto | @egora.tech · 099 007 2653 · wa.me/593990072653 | `studio/src/brand/contact.ts` | — |
 | Skills | 12 skills EGORA + skills oficiales de Remotion | `.claude/skills/`, `studio/.claude/skills/`, `studio/skills-lock.json` | — |
 | NOVA | En pausa (D49, D65) | `assets-src/nova/`, `docs/personajes/nova/`, commit `ea962ed` | Nada hasta su reactivación |
-| Landing de construcción | No existe | — | Contenido (real o ficticio etiquetado) y aprobación del alcance |
+| Landing de construcción | Prototipo v0 con datos ficticios, en GitHub (sin desplegar) | `egora-construccion/README.md` | Contenido real (nombre, servicios, zona, WhatsApp, fotos con permiso), confirmar compromisos y preguntas frecuentes, prueba en teléfonos reales, revisión con el cliente y despliegue autorizado |
 | Sitio oficial | No existe | — | Después de la landing |
 | Material comercial (EG-01/02, demo) | No está en el repo | Solo EG-01 en `Documents\Codex` | Decidir si se versiona aquí |
 | Legal y marca | Sin registro | — | SENADI, dominio y correo |
@@ -54,18 +54,13 @@ Duraciones medidas con ffprobe el 2026-12-25. Todas en 1080×1920, H.264, 30 fps
 1. **Fuentes del trabajo de Claude Duet** (canales `chan_014Fhi9E6opNQTdgSabZERCF` y `chan_01Mu2iZKwkhYMWKY2b6FrNNB`): Claude Code local no puede leer los canales de Duet, y en GitHub no hay ramas suyas. Hay que pedir en Duet un push a una rama (por ejemplo `duet/ultima-unidad`) o copiar los archivos a `Downloads\EGORA`.
 2. **Confirmar** que el reel del 20-dic es «La última unidad» y que la imagen del 25-dic es la creada en Duet.
 3. **¿Publicar EF01 y «Tu próximo cliente»?** Están aprobados o en borrador, pero no publicados.
-4. **Construcción:** ¿hay contenido real (nombre, servicios, fotos, WhatsApp) o empezamos con datos ficticios etiquetados?
+4. ~~**Construcción:** ¿contenido real o ficticio?~~ **Resuelto (2026-12-25):** se empezó con datos ficticios etiquetados. Para publicar falta el contenido real del cliente.
 
 ## 5. Siguiente tarea propuesta
 
-**P1-01: landing de construcción** en un repo nuevo (`C:\GitHub\egora-construccion`) con Next.js + TS + Tailwind, estática (D64). Combina los conceptos A y B, galería de ejemplo etiquetada y formulario que abre WhatsApp con un mensaje revisable.
-Criterios de aceptación:
-- Se usa bien en el teléfono.
-- El formulario valida los campos.
-- El mensaje de WhatsApp no se envía automáticamente.
-- Los ejemplos están marcados como ficticios.
-- `build` y `lint` pasan.
-- Sin backend ni despliegue.
+**P1-01 (en curso): landing de construcción.** El prototipo v0 cumple los criterios de aceptación: uso en móvil, validación del formulario, WhatsApp sin envío automático, ejemplos marcados como ficticios, `build` y `lint` OK, sin backend ni despliegue. Siguiente paso: revisarlo con el cliente y reemplazar los datos ficticios (checklist «Antes de publicar» del README). El despliegue requiere autorización de Esteban.
+
+**Handoff — 2026-12-26 (web de construcción):** Claude Code (local). Rediseño con ui-ux-pro-max a pedido de Esteban; se añadieron Dialog y Accordion de shadcn/ui; se corrigió el AccordionContent generado (recortaba el texto). QA en Chrome headless a 1440 y 390 px (atajos por tipo de obra, filtro, lightbox, formulario, acordeón, menú móvil); Esteban confirmó en su navegador que las preguntas frecuentes funcionan. Commit y push autorizados: `egora-construccion` `fbff01a` sobre el commit inicial que creó GitHub. Las skills locales (`.agents/`, `.claude/`, `skills-lock.json`) quedan fuera del repo por `.gitignore`.
 
 ## 6. Handoff — 2026-12-25
 
